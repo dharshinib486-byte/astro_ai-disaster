@@ -1,0 +1,6 @@
+{
+  "name": "ASTRO",
+  "description": "ASTRO – AI-Based Satellite Disaster Prediction & Intelligence System for Floods, Cyclones, and Forest Fires.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
